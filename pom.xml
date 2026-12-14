@@ -28,7 +28,8 @@
 
         <!-- Your current SonarQube server -->
         <sonar.host.url>http://100.122.74.48:9000/</sonar.host.url>
-
+        <sonar.token>squ_2be11c215a9b152c5a0a1ae215ff87a25545c668</sonar.token>
+             
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
