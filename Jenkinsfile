@@ -52,6 +52,14 @@ node
 
     // STAGE 4: UPLOAD ARTIFACT TO NEXUS
     stage("UploadArtifactsintoNexus")
+{
+    withCredentials([
+        usernamePassword(
+            credentialsId: 'NexusCredentials',
+            usernameVariable: 'NEXUS_USERNAME',
+            passwordVariable: 'NEXUS_PASSWORD'
+        )
+    ])
     {
         sh """
             ${mavenHome}/bin/mvn \
@@ -59,6 +67,7 @@ node
             deploy
         """
     }
+}
 
     /*
     // STAGE 5: TOMCAT DEPLOYMENT
